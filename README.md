@@ -79,7 +79,5 @@ Open `results/final_run/report.html` once the selected final run evidence has be
 
 ## Known Limitations
 
-- Twitch wording, live channel inventory, and playback conditions vary. A run can be blocked when the viewport after both swipes has no actionable LIVE card.
-- Streamer content warnings were not observed on the live site. Streamer popup mechanics were checked in simulation.
-- Advertisement and offline detection remain unverified on the live site.
-- Early identification of the Open in App prompt has unit coverage and awaits live verification.
+- Twitch UI, live results, and playback conditions can vary. WAP-001 reports `BLOCKED` if no actionable LIVE card is visible after the two required swipes.
+- Streamer-page popup handling was tested in local simulation. Content warnings were not observed during live exploration, and ad and offline detection have not been verified on Twitch.
