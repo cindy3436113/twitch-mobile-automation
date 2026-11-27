@@ -75,7 +75,7 @@ Open `results/final_run/report.html` once the selected final run evidence has be
 
 ## Actual Execution GIF
 
-The recording location is [docs/assets/demo.gif](docs/assets/demo.gif). Add the real Windows execution recording there when it is available.
+![Actual WAP-001 execution on Windows](docs/assets/demo.gif)
 
 ## Known Limitations
 

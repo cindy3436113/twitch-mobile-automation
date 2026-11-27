@@ -1,0 +1,61 @@
+Run ID: 20261127T035641935876Z-aaf170af
+INFO     twitch_qa.execution:run_e2e.py:75 2 collection_completed Collection completed
+INFO     twitch_qa.execution:run_e2e.py:75 3 test_started test_wap_001
+INFO     twitch_qa.execution:run_e2e.py:75 4 browser_metrics Chrome mobile session started
+INFO     twitch_qa.execution:run_e2e.py:75 5 step_started Go to Twitch
+INFO     twitch_qa.execution:run_e2e.py:75 6 navigation_started Opening Twitch entry URL
+INFO     twitch_qa.execution:run_e2e.py:75 7 browser_metrics Twitch mobile homepage verified
+INFO     twitch_qa.execution:run_e2e.py:75 8 step_completed Go to Twitch
+INFO     twitch_qa.execution:run_e2e.py:75 9 step_started Open Search
+INFO     twitch_qa.execution:run_e2e.py:75 10 popup_detected known: 建立帳號，掌握心愛創作者的動態
+
+觀看實況以獲得獎勵，並可加入聊天室，享受更多功能。
+
+註冊
+繼續觀賞
+INFO     twitch_qa.execution:run_e2e.py:75 11 popup_handled Handled browse_signup_continue_watching
+INFO     twitch_qa.execution:run_e2e.py:75 12 popup_observation Handled
+INFO     twitch_qa.execution:run_e2e.py:75 13 step_completed Open Search
+INFO     twitch_qa.execution:run_e2e.py:75 14 step_started Search StarCraft II
+INFO     twitch_qa.execution:run_e2e.py:75 15 search_keyword StarCraft II
+INFO     twitch_qa.execution:run_e2e.py:75 16 popup_observation Handled
+INFO     twitch_qa.execution:run_e2e.py:75 17 search_results Observed 5 eligible search results
+INFO     twitch_qa.execution:run_e2e.py:75 18 step_completed Search StarCraft II
+INFO     twitch_qa.execution:run_e2e.py:75 19 step_started Scroll Down Twice
+INFO     twitch_qa.execution:run_e2e.py:75 20 scroll_distance Swipe 1: 292 CSS px
+INFO     twitch_qa.execution:run_e2e.py:75 21 scroll_distance Swipe 2: 178 CSS px
+INFO     twitch_qa.execution:run_e2e.py:75 22 step_completed Scroll Down Twice
+INFO     twitch_qa.execution:run_e2e.py:75 23 step_started Select One LIVE Streamer
+INFO     twitch_qa.execution:run_e2e.py:75 24 streamer_candidates Observed 5 candidate cards
+INFO     twitch_qa.execution:run_e2e.py:75 25 streamer_candidate_chosen Artosis
+INFO     twitch_qa.execution:run_e2e.py:75 26 streamer_selected Artosis (live)
+INFO     twitch_qa.execution:run_e2e.py:75 27 identity_verified Artosis
+INFO     twitch_qa.execution:run_e2e.py:75 28 step_completed Select One LIVE Streamer
+INFO     twitch_qa.execution:run_e2e.py:75 29 step_started Wait Until Loaded and Capture Screenshot
+INFO     twitch_qa.execution:run_e2e.py:75 30 video_state_changed UNKNOWN_PLAYER_STATE
+INFO     twitch_qa.execution:run_e2e.py:75 31 player_observation Player observation
+INFO     twitch_qa.execution:run_e2e.py:75 32 player_observation Player observation
+INFO     twitch_qa.execution:run_e2e.py:75 33 video_state_changed PLAYER_READY
+INFO     twitch_qa.execution:run_e2e.py:75 34 playback_sample 0.090s (+0.000s)
+INFO     twitch_qa.execution:run_e2e.py:75 35 player_observation Player observation
+INFO     twitch_qa.execution:run_e2e.py:75 36 player_observation Player observation
+INFO     twitch_qa.execution:run_e2e.py:75 37 player_observation Player observation
+INFO     twitch_qa.execution:run_e2e.py:75 38 player_observation Player observation
+INFO     twitch_qa.execution:run_e2e.py:75 39 player_observation Player observation
+INFO     twitch_qa.execution:run_e2e.py:75 40 playback_sample 1.350s (+1.260s)
+INFO     twitch_qa.execution:run_e2e.py:75 41 player_observation Player observation
+INFO     twitch_qa.execution:run_e2e.py:75 42 player_observation Player observation
+INFO     twitch_qa.execution:run_e2e.py:75 43 player_observation Player observation
+INFO     twitch_qa.execution:run_e2e.py:75 44 player_observation Player observation
+INFO     twitch_qa.execution:run_e2e.py:75 45 playback_sample 2.402s (+2.312s)
+INFO     twitch_qa.execution:run_e2e.py:75 46 video_state_changed LIVE_PLAYING
+INFO     twitch_qa.execution:run_e2e.py:75 47 player_observation Player observation
+INFO     twitch_qa.execution:run_e2e.py:75 48 identity_reverified Artosis
+INFO     twitch_qa.execution:run_e2e.py:75 49 final_screenshot_verification Streamer and LIVE player verified before capture
+INFO     twitch_qa.execution:run_e2e.py:75 50 screenshot_captured final_screenshot
+INFO     twitch_qa.execution:run_e2e.py:75 51 popup_observation Not Observed
+INFO     twitch_qa.execution:run_e2e.py:75 52 final_success Qualified LIVE playback and final screenshot verified
+INFO     twitch_qa.execution:run_e2e.py:75 53 step_completed Wait Until Loaded and Capture Screenshot
+INFO     twitch_qa.execution:run_e2e.py:75 54 driver_closed Chrome quit completed
+INFO     twitch_qa.execution:run_e2e.py:75 55 test_completed test_wap_001
+Pytest exit code: 0
